@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- light or dark, like the system -->
+    <style name="Theme.MassDelete" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/blue</item>
+        <item name="colorAccent">@color/accent</item>
+    </style>
+
+    <!-- always dark, photos and videos are shown on black -->
+    <style name="Theme.MassDelete.Viewer" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">@color/blue</item>
+        <item name="colorAccent">@color/light_red</item>
+        <item name="android:windowBackground">@color/black</item>
+    </style>
+</resources>

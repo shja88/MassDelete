@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+  <!-- photo -->
+  <path
+      android:pathData="M27,33H67V67H27Z"
+      android:fillColor="#FFFFFF"/>
+  <path
+      android:pathData="M31,37H63V63H31Z"
+      android:fillColor="#8AB8EE"/>
+  <path
+      android:pathData="M36,43a3.5,3.5 0,1 1 7,0a3.5,3.5 0,1 1 -7,0Z"
+      android:fillColor="#FFD54F"/>
+  <path
+      android:pathData="M31,63L42,49L50,58L54,53L63,63Z"
+      android:fillColor="#3C8D5A"/>
+  <!-- trash can, with an outline in the background color -->
+  <path
+      android:pathData="M52,50H59V46.5H73V50H80V58H77.5L75.5,80H56.5L54.5,58H52Z"
+      android:fillColor="#1E3A5F"/>
+  <path
+      android:pathData="M54,52H61V48.5H71V52H78V56H54ZM56.5,58H75.5L73.5,78H58.5Z"
+      android:fillColor="#EF5350"/>
+  <path
+      android:pathData="M61,61H63V75H61ZM65,61H67V75H65ZM69,61H71V75H69Z"
+      android:fillColor="#FFFFFF"/>
+</vector>

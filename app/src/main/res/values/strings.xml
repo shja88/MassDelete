@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mass Delete</string>
+
+    <!-- Start screen -->
+    <string name="permission_explanation">This app needs access to the photos and videos on your device, to show them and delete the ones you tick.</string>
+    <string name="permission_allow">Allow access</string>
+    <string name="permission_denied">Permission denied</string>
+    <string name="permission_denied_message">To view and delete files, allow access to photos and videos in the app\'s system settings.</string>
+    <string name="open_settings">Open settings</string>
+    <string name="cancel">Cancel</string>
+    <string name="sort_title">Order</string>
+    <string name="sort_newest">Newest first</string>
+    <string name="sort_oldest">Oldest first</string>
+    <string name="sort_largest">Largest first</string>
+    <string name="sort_smallest">Smallest first</string>
+    <string name="sort_name_a_to_z">Name, A to Z</string>
+    <string name="sort_name_z_to_a">Name, Z to A</string>
+    <string name="folder_title">What to view</string>
+    <string name="folder_all">Entire storage</string>
+    <string name="folder_internal_root">Internal storage</string>
+    <string name="folder_unknown">Unknown folder</string>
+    <string name="more_files">Choose more photos and videos</string>
+    <string name="start">Start</string>
+    <string name="no_files">No photos or videos found</string>
+    <plurals name="file_count">
+        <item quantity="one">%,d file</item>
+        <item quantity="other">%,d files</item>
+    </plurals>
+
+    <!-- Viewer -->
+    <string name="position">%1$,d / %2$,d</string>
+    <string name="ticked">%1$,d ticked, %2$s</string>
+    <string name="delete">Delete</string>
+    <string name="date_and_size">%1$s, %2$s</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+    <string name="tick">Tick to delete</string>
+    <string name="mute">Mute</string>
+    <string name="unmute">Unmute</string>
+    <string name="cannot_show">This file can\'t be shown</string>
+    <string name="no_files_left">No files left to view</string>
+
+    <!-- Review screen and delete dialog -->
+    <plurals name="delete_question">
+        <item quantity="one">Are you sure you want to delete %,d file?</item>
+        <item quantity="other">Are you sure you want to delete %,d files?</item>
+    </plurals>
+    <string name="move_to_trash">Move to trash (kept for about 30 days)</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <plurals name="deleted">
+        <item quantity="one">%,d file deleted</item>
+        <item quantity="other">%,d files deleted</item>
+    </plurals>
+    <plurals name="trashed">
+        <item quantity="one">%,d file moved to trash</item>
+        <item quantity="other">%,d files moved to trash</item>
+    </plurals>
+    <plurals name="not_deleted">
+        <item quantity="one">%,d file couldn\'t be deleted and is still ticked</item>
+        <item quantity="other">%,d files couldn\'t be deleted and are still ticked</item>
+    </plurals>
+
+    <plurals name="keep_unticked_question">
+        <item quantity="one">You unticked %,d file here. Do you want to keep it unticked?</item>
+        <item quantity="other">You unticked %,d files here. Do you want to keep them unticked?</item>
+    </plurals>
+
+    <!-- Exit dialog -->
+    <plurals name="exit_question">
+        <item quantity="one">You have %,d ticked file that wasn\'t deleted. The tick will be lost if you exit. Are you sure you want to exit?</item>
+        <item quantity="other">You have %,d ticked files that weren\'t deleted. The ticks will be lost if you exit. Are you sure you want to exit?</item>
+    </plurals>
+</resources>

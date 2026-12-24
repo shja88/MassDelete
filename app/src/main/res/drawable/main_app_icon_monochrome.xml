@@ -1,0 +1,18 @@
+<!-- Single-color version of main_app_icon, tinted by the system for themed icons -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+  <!-- photo frame, cut off where the trash can is -->
+  <path
+      android:pathData="M27,33H67V46H63V37H31V63H52V67H27Z"
+      android:fillColor="#000000"/>
+  <path
+      android:pathData="M36,43a3.5,3.5 0,1 1 7,0a3.5,3.5 0,1 1 -7,0ZM33,61L42,50L51,61Z"
+      android:fillColor="#000000"/>
+  <path
+      android:fillType="evenOdd"
+      android:pathData="M54,52H61V48.5H71V52H78V56H54ZM56.5,58H75.5L73.5,78H58.5ZM61,61V75H63V61ZM65,61V75H67V61ZM69,61V75H71V61Z"
+      android:fillColor="#000000"/>
+</vector>
